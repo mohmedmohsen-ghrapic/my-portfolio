@@ -201,7 +201,6 @@ footer .b{color:#7d7a77;font-size:.8rem;margin-top:22px}
 <footer><div class="wrap">
 <h3>MOHAMED MOHSEN</h3>
 <p data-en="Building Brands. Creating Possibilities. Creative thinking and digital solutions to help businesses establish their identity, strengthen their presence, and move forward.">نبني العلامات ونصنع الإمكانيات. تفكير إبداعي وحلول رقمية لمساعدة الأعمال على تأسيس هويتها وتعزيز حضورها والمضي قدمًا.</p>
-<div class="ic" id="ic2"></div>
 <div class="b">© 2026 Mohamed Mohsen <span id="em"></span></div>
 </div></footer>
 
@@ -245,7 +244,7 @@ function drawSite(){
  const wn=String(s.whatsapp||"").replace(/\D/g,"");
  const IC=[["WhatsApp","https://wa.me/"+wn,P.wa],["Email","mailto:"+s.email,P.em],["LinkedIn","https://www.linkedin.com/in/mohamed-mohsen-ab4944356/",P.li],["Behance","https://www.behance.net/mohamedmohsen330",P.be]];
  const ih=IC.map(x=>`<a href="${esc(x[1])}" ${x[1].startsWith("http")?'target="_blank" rel="noopener"':""} aria-label="${x[0]}" title="${x[0]}"><svg viewBox="0 0 24 24"><path d="${x[2]}"/></svg></a>`).join("");
- $("ic").innerHTML=ih;$("ic2").innerHTML=ih;
+ $("ic").innerHTML=ih;
  $("soc").innerHTML=(s.socials||[]).filter(x=>x.url&&/^https?:\/\//i.test(x.url)).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label||N[x.platform]||"Link")}</a>`).join("");
 }
 function apply(){
