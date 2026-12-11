@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Mohsen — Creative Studio</title>
+<meta name="claude:search" content="Bilingual Arabic and English personal portfolio for Mohamed Mohsen, a creative designer and digital solutions professional. Dark minimalist studio site with orange glow, selected projects, creative and digital services, about, testimonial and contact. Similar to a premium creative director portfolio.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--surface:#151515;--card:#111;--border:#37312D;--soft:#211D1A;--text:#F5F5F5;--muted:#A5A5A5;--dim:#6B6663;--accent:#FF4A1F;--deep:#C53B1D;--ease:cubic-bezier(.22,1,.36,1);--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.8 "IBM Plex Sans Arabic",Inter,system-ui,sans-serif;overflow-x:hidden}
+html[lang=en] body{font-family:Inter,"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.mono{font:400 .8125rem/1 "JetBrains Mono",monospace;letter-spacing:.06em;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--pad);position:relative}
+/* grid lines */
+.lines{position:fixed;inset:0;pointer-events:none;z-index:0;display:flex;justify-content:center}
+.lines div{width:min(1280px,100% - 2*var(--pad));display:grid;grid-template-columns:repeat(3,1fr);border-inline:1px solid var(--soft)}
+.lines span{border-inline-end:1px solid var(--soft)}
+main,footer,nav{position:relative;z-index:1}
+/* nav */
+nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));inset-inline:0;display:flex;justify-content:center;z-index:50;padding-inline:12px}
+.pill{display:flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--border);border-radius:999px;background:rgba(20,20,20,.65);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);max-width:100%}
+.pill a.l{padding:8px 14px;font-size:.9rem;color:var(--muted);transition:color .3s;white-space:nowrap}
+.pill a.l:hover{color:var(--text)}
+.logo{font-weight:700;padding:0 12px;white-space:nowrap}
+.lang{background:none;border:1px solid var(--border);color:var(--text);border-radius:999px;padding:7px 12px;cursor:pointer;font:inherit;font-size:.8rem}
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 28px;border-radius:999px;font-weight:500;font-size:1rem;border:1px solid var(--border);transition:transform .25s var(--ease),box-shadow .25s,border-color .3s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.w{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn.w:hover{box-shadow:0 10px 30px -10px rgba(255,74,31,.5)}
+.btn.g{background:transparent;color:var(--text)}.btn.g:hover{border-color:var(--accent)}
+.btn.s{height:38px;padding:0 18px;font-size:.85rem}
+@media(max-width:760px){.pill a.l{display:none}.pill a.l.k{display:block}}
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:140px 0 60px;position:relative;overflow:hidden}
+.glow{position:absolute;inset-inline:-10%;bottom:-25%;height:70%;pointer-events:none;background:radial-gradient(60% 55% at 50% 100%,rgba(255,74,31,.5),rgba(197,59,29,.22) 40%,transparent 75%),radial-gradient(35% 30% at 12% 105%,rgba(255,122,61,.3),transparent 70%);animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.65}}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:.85rem;margin-bottom:28px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:pulse 2.4s infinite}
+h1{font-size:clamp(2.75rem,7vw,6rem);line-height:1.1;font-weight:700;max-width:15ch;margin-inline:auto}
+html[lang=en] h1{letter-spacing:-.03em;line-height:1.05;max-width:13ch}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--text),#ff8a5c 70%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);max-width:56ch;margin:24px auto 36px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.marq{direction:ltr;overflow:hidden;margin-top:64px;width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:16px;width:max-content;animation:mv 60s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+@keyframes mv{to{transform:translateX(-50%)}}
+.th{width:clamp(150px,22vw,260px);aspect-ratio:4/3;border-radius:20px;border:1px solid var(--border);flex:none;position:relative;overflow:hidden}
+.stats{display:flex;justify-content:center;gap:clamp(24px,6vw,72px);margin-top:48px;flex-wrap:wrap;position:relative}
+.stats b{display:block;font:700 1.6rem "JetBrains Mono",monospace;direction:ltr}
+.stats small{color:var(--muted);font-size:.85rem}
+/* clients */
+.cl{padding-block:clamp(48px,7vw,88px);border-block:1px solid var(--soft)}
+.cl .lab{justify-content:center}
+.clg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--soft);border:1px solid var(--soft);border-radius:20px;overflow:hidden}
+.clg a{background:var(--bg);min-height:110px;display:grid;place-items:center;padding:20px;color:var(--dim);font-weight:700;font-size:1.05rem;text-align:center;transition:color .3s,background .3s}
+.clg a:hover{color:var(--text);background:var(--card)}
+.clg img{max-width:120px;max-height:48px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.55;transition:.3s}
+.clg a:hover img{opacity:1;filter:none}
+/* sections */
+section{padding-block:clamp(80px,12vw,160px)}
+.lab{display:flex;align-items:center;gap:10px;color:var(--muted);margin-bottom:20px}
+h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.15;font-weight:600;margin-bottom:48px;max-width:20ch}
+html[lang=en] h2{letter-spacing:-.02em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.chip{border:1px solid var(--border);border-radius:999px;padding:7px 16px;font-size:.85rem;color:var(--muted);background:none;cursor:pointer;font-family:inherit;transition:.3s}
+.chip.on,.chip:hover{color:var(--bg);background:var(--text);border-color:var(--text)}
+.works{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.card{grid-column:span 3;background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;transition:box-shadow .4s,transform .4s var(--ease)}
+.card:nth-child(4n+1),.card:nth-child(4n){grid-column:span 4}
+.card:nth-child(4n+2),.card:nth-child(4n+3){grid-column:span 2}
+.card:hover{box-shadow:0 1px 0 0 rgba(255,74,31,.6),0 20px 60px -20px rgba(255,74,31,.25)}
+.img{aspect-ratio:4/3;overflow:hidden;position:relative}
+.img i{position:absolute;inset:0;transition:transform .8s var(--ease)}
+.card:hover .img i{transform:scale(1.04)}
+.cap{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cap h3{font-size:1.1rem;font-weight:600}.cap p{color:var(--dim);margin-top:6px}
+.arr{color:var(--muted);transition:.3s}.card:hover .arr{color:var(--accent);transform:translate(3px,-3px)}
+html[dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}html[dir=rtl] .card:hover .arr{transform:scaleX(-1) translate(3px,-3px)}
+@media(max-width:760px){.card,.card:nth-child(n){grid-column:span 6}}
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--border);border-radius:24px;background:var(--card);overflow:hidden}
+.svc>div{padding:clamp(20px,3vw,40px)}
+.svc>div+div{border-inline-start:1px solid var(--border);background:linear-gradient(200deg,rgba(255,74,31,.07),transparent 60%)}
+.svc h3{font-size:1.4rem;margin-bottom:8px}
+.svc .d{color:var(--muted);margin-bottom:20px}
+.row{display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--soft);transition:padding .3s var(--ease),border-color .3s}
+.row:hover{padding-inline-start:10px;border-color:var(--accent)}
+.row .mono{color:var(--accent)}
+.row span:nth-child(2){flex:1}
+@media(max-width:760px){.svc{grid-template-columns:1fr}.svc>div+div{border-inline-start:0;border-top:1px solid var(--border)}}
+.band{margin-top:24px;border:1px solid var(--border);border-radius:24px;padding:clamp(24px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:radial-gradient(70% 120% at 50% 130%,rgba(255,74,31,.28),transparent 70%),var(--card)}
+.band h3{font-size:1.5rem}.band p{color:var(--muted)}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(32px,6vw,80px);align-items:start}
+.ph{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--border);background:radial-gradient(80% 60% at 50% 100%,rgba(255,74,31,.35),transparent 70%),var(--card);display:grid;place-items:center;color:var(--dim)}
+.about p{color:var(--muted);margin-bottom:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags span{border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+/* quote */
+.q{text-align:center}
+.q blockquote{font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.5;max-width:30ch;margin:0 auto 24px;font-weight:500}
+.q cite{color:var(--muted);font-style:normal}
+/* contact */
+.contact{text-align:center;position:relative;overflow:hidden;padding-bottom:140px}
+.contact .glow{bottom:-35%}
+.contact h2{margin-inline:auto}
+footer{border-top:1px solid var(--soft);padding:24px var(--pad);display:flex;justify-content:space-between;color:var(--dim);font-size:.85rem;flex-wrap:wrap;gap:8px;background:var(--bg)}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="lines"><div><span></span><span></span><span></span></div></div>
+<nav><div class="pill">
+<a class="logo" href="#top">MM<span style="color:var(--accent)">.</span></a>
+<a class="l" href="#work" data-en="Work">أعمال</a>
+<a class="l" href="#services" data-en="Services">خدمات</a>
+<a class="l" href="#about" data-en="About">عني</a>
+<button class="lang" id="lang" aria-label="Language">EN</button>
+<a class="btn w s" href="#contact" data-en="Contact">تواصل</a>
+</div></nav>
+
+<main id="top">
+<header class="hero">
+<div class="glow"></div>
+<div class="wrap">
+<div class="badge rv"><span class="dot"></span><span data-en="Available for new projects">متاح لمشاريع جديدة</span></div>
+<h1 class="rv" data-html-en="I design the <em>brand</em>.<br>I build the digital presence." data-html-ar="أصمم <em>الهوية</em>،<br>وأبني الحضور الرقمي لعملك."></h1>
+<p class="sub rv" data-en="8+ years across graphic design, motion, AI visuals and business growth. One studio, from brand identity to a website that sells.">أكثر من 8 سنوات في التصميم والموشن والمحتوى بالذكاء الاصطناعي ونمو الأعمال. استوديو واحد، من الهوية البصرية حتى موقع يبيع لك.</p>
+<div class="cta rv"><a class="btn w" href="#work" data-en="View my work">شاهد أعمالي</a><a class="btn g" href="#contact" data-en="Start a project">ابدأ مشروعك</a></div>
+</div>
+<div class="marq rv"><div class="track" id="track"></div></div>
+<div class="stats rv"><div><b>8+</b><small data-en="Years of experience">سنوات خبرة</small></div><div><b>100+</b><small data-en="Projects delivered">مشروع منجز</small></div><div><b>50+</b><small data-en="Happy clients">عميل</small></div></div>
+</header>
+
+<section class="cl"><div class="wrap">
+<div class="lab mono rv"><span class="dot"></span><span data-en="TRUSTED BY">عملاء وثقوا بي</span></div>
+<div class="clg rv" id="clients"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="lab mono rv"><span class="dot"></span>[ 01 ] <span data-en="SELECTED WORK">أعمال مختارة</span></div>
+<h2 class="rv" data-en="Work that speaks before I do.">أعمال تتكلم قبلي.</h2>
+<div class="chips rv" id="chips"></div>
+<div class="works" id="works"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="lab mono rv"><span class="dot"></span>[ 02 ] <span data-en="SERVICES">الخدمات</span></div>
+<h2 class="rv" data-en="Creative craft. Digital growth.">إبداع في التنفيذ. ونمو رقمي.</h2>
+<div class="svc rv">
+<div><h3 data-en="Creative & Visual">الإبداع والمحتوى البصري</h3><p class="d" data-en="Identity and visuals that make a brand remembered.">هويات ومحتوى بصري يجعل علامتك لا تُنسى.</p>
+<div class="row"><span class="mono">01</span><span data-en="Brand identity">هوية بصرية</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">02</span><span data-en="Company profiles & print">ملفات تعريفية ومطبوعات</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">03</span><span data-en="Motion graphics & video">موشن جرافيك وفيديو</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">04</span><span data-en="Product photography & AI visuals">تصوير منتجات ومحتوى بالذكاء الاصطناعي</span><span class="arr">↗</span></div></div>
+<div><h3 data-en="Digital Solutions">الحلول الرقمية</h3><p class="d" data-en="Everything a small business needs to show up online and grow.">كل ما تحتاجه الشركة الصغيرة لتظهر وتنمو أونلاين.</p>
+<div class="row"><span class="mono">05</span><span data-en="WordPress websites">مواقع ووردبريس</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">06</span><span data-en="SEO">تحسين محركات البحث SEO</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">07</span><span data-en="Paid advertising">إعلانات ممولة</span><span class="arr">↗</span></div>
+<div class="row"><span class="mono">08</span><span data-en="Social media management">إدارة السوشيال ميديا</span><span class="arr">↗</span></div></div>
+</div>
+<div class="band rv"><div><h3 data-en="Startup packages">باقات للشركات الناشئة</h3><p data-en="Identity + website + launch content, in one clear package.">هوية + موقع + محتوى إطلاق، في باقة واحدة واضحة.</p></div><a class="btn w" href="#contact" data-en="Ask for a quote">اطلب عرض سعر</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="ph rv mono">PHOTO</div>
+<div class="rv"><div class="lab mono"><span class="dot"></span>[ 03 ] <span data-en="ABOUT">من أنا</span></div>
+<h2 data-en="Designer first. Problem-solver always.">مصمم أولاً، وحلّال مشاكل دائماً.</h2>
+<p data-en="I'm Mohamed Mohsen. For over eight years I've worked across graphic design, motion, content, social media and sales. I understand both the creative side and what a business needs from it.">أنا محمد محسن. أعمل منذ أكثر من ثماني سنوات في التصميم والموشن والمحتوى والسوشيال ميديا والمبيعات، وأفهم الجانب الإبداعي وما يحتاجه العمل منه.</p>
+<p data-en="Today I combine design with AI tools, websites and marketing, so small and growing companies get one partner instead of five.">اليوم أجمع التصميم مع أدوات الذكاء الاصطناعي والمواقع والتسويق، فتحصل الشركات الصغيرة والناشئة على شريك واحد بدل خمسة.</p>
+<div class="tags"><span>After Effects</span><span>Premiere</span><span>Photoshop</span><span>Illustrator</span><span>WordPress</span><span>SEO</span><span>AI Tools</span><span>Microsoft 365</span></div></div>
+</div></section>
+
+<section class="q"><div class="wrap rv">
+<blockquote data-en="“He understood our brand faster than we did, and delivered more than we asked.”">«فهم علامتنا أسرع منا، وسلّم أكثر مما طلبنا.»</blockquote>
+<cite data-en="Client name, Company">اسم العميل، الشركة</cite>
+</div></section>
+
+<section id="contact" class="contact"><div class="glow"></div><div class="wrap">
+<div class="lab mono rv" style="justify-content:center"><span class="dot"></span>[ 04 ] <span data-en="CONTACT">تواصل</span></div>
+<h2 class="rv" data-en="Have a project? Let's build it.">عندك مشروع؟ خلّنا نبنيه.</h2>
+<div class="cta rv"><a class="btn w" href="https://wa.me/" target="_blank" rel="noopener" data-en="WhatsApp me">راسلني واتساب</a><a class="btn g" href="mailto:hello@example.com">hello@example.com</a></div>
+</div></section>
+</main>
+<footer><span>© 2026 Mohamed Mohsen</span><span data-en="Designed & built by Mohamed Mohsen">تصميم وتنفيذ محمد محسن</span></footer>
+
+<script>
+const works=[["هوية بصرية","Brand identity","brand",15],["موشن جرافيك","Motion graphics","motion",20],["سوشيال ميديا","Social media","social",10],["ملف تعريفي","Company profile","brand",25],["موقع ووردبريس","WordPress site","web",18],["محتوى بالذكاء الاصطناعي","AI visuals","motion",8]];
+const cats=[["all","الكل","All"],["brand","هوية","Identity"],["motion","موشن","Motion"],["social","سوشيال","Social"],["web","ويب","Web"]];
+/* ===== العملاء: عدّل هذه القائمة فقط =====
+   name: اسم العميل | logo: رابط الشعار (اتركه "" لإظهار الاسم نصاً) | url: رابط اختياري */
+const clients=[
+ {name:"Hamdan Law Firm",logo:"",url:""},
+ {name:"Makanak Real Estate",logo:"",url:""},
+ {name:"Artal Group",logo:"",url:""},
+ {name:"Alhadmool",logo:"",url:""},
+ {name:"Quarter Kilo",logo:"",url:""},
+ {name:"Client Name",logo:"",url:""}
+];
+document.getElementById("clients").innerHTML=clients.map(c=>`<a href="${c.url||"#"}" ${c.url?'target="_blank" rel="noopener"':""} aria-label="${c.name}">${c.logo?`<img src="${c.logo}" alt="${c.name}" loading="lazy">`:c.name}</a>`).join("");
+let lang="ar",filter="all";
+try{lang=localStorage.getItem("l")||"ar"}catch(e){}
+const g=h=>`background:radial-gradient(80% 80% at ${30+h*2}% 120%,rgba(255,74,31,.55),transparent 65%),linear-gradient(${h*9}deg,#1c1c1c,#0c0c0c)`;
+track.innerHTML=[...works,...works].map(w=>`<div class="th" style="${g(w[3])}"></div>`).join("");
+function draw(){
+ document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c[0]==filter?"on":""}" data-f="${c[0]}">${lang=="ar"?c[1]:c[2]}</button>`).join("");
+ document.getElementById("works").innerHTML=works.filter(w=>filter=="all"||w[2]==filter).map((w,i)=>`<a class="card rv in" href="#"><div class="img"><i style="${g(w[3])}"></i></div><div class="cap"><div><h3>${lang=="ar"?w[0]:w[1]}</h3><p class="mono">0${i+1} · ${w[2].toUpperCase()}</p></div><span class="arr">↗</span></div></a>`).join("");
+}
+function apply(){
+ document.documentElement.lang=lang;document.documentElement.dir=lang=="ar"?"rtl":"ltr";
+ document.getElementById("lang").textContent=lang=="ar"?"EN":"عربي";
+ document.querySelectorAll("[data-en]").forEach(e=>{e.dataset.ar=e.dataset.ar||e.textContent;e.textContent=lang=="ar"?e.dataset.ar:e.dataset.en});
+ document.querySelectorAll("[data-html-en]").forEach(e=>e.innerHTML=lang=="ar"?e.dataset.htmlAr:e.dataset.htmlEn);
+ draw();
+}
+document.getElementById("lang").onclick=()=>{lang=lang=="ar"?"en":"ar";try{localStorage.setItem("l",lang)}catch(e){}apply()};
+document.getElementById("chips").onclick=e=>{const f=e.target.dataset.f;if(f){filter=f;draw()}};
+apply();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%4)*80+"ms";io.observe(e)});
+</script>
+</body>
+</html>
