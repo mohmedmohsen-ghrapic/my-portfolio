@@ -11,18 +11,33 @@
       "url": ""
     },
     {
-      "name": "Artal Group",
-      "logo": "",
+      "name": "CRISPO",
+      "logo": "/images/uploads/CRISPO.png",
       "url": ""
     },
     {
-      "name": "Alhadmool",
-      "logo": "",
+      "name": "ELLEZA BRAND",
+      "logo": "/images/uploads/ELLEZA BRAND.png",
       "url": ""
     },
     {
-      "name": "Quarter Kilo",
-      "logo": "",
+      "name": "Absher",
+      "logo": "/images/uploads/Absher.png",
+      "url": ""
+    },
+    {
+      "name": "aqar",
+      "logo": "/images/uploads/AQAR.png",
+      "url": ""
+    },
+    {
+      "name": "AWANY",
+      "logo": "/images/uploads/AWANY.png",
+      "url": ""
+    },
+    {
+      "name": "HEAIX",
+      "logo": "/images/uploads/HEAIX.png",
       "url": ""
     }
   ]
