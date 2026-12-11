@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "title_ar": "هوية بصرية",
+      "title_en": "Brand identity",
+      "category": "brand",
+      "image": "",
+      "url": ""
+    },
+    {
+      "title_ar": "موشن جرافيك",
+      "title_en": "Motion graphics",
+      "category": "motion",
+      "image": "",
+      "url": ""
+    },
+    {
+      "title_ar": "سوشيال ميديا",
+      "title_en": "Social media",
+      "category": "social",
+      "image": "",
+      "url": ""
+    },
+    {
+      "title_ar": "ملف تعريفي",
+      "title_en": "Company profile",
+      "category": "brand",
+      "image": "",
+      "url": ""
+    },
+    {
+      "title_ar": "موقع ووردبريس",
+      "title_en": "WordPress site",
+      "category": "web",
+      "image": "",
+      "url": ""
+    },
+    {
+      "title_ar": "محتوى بالذكاء الاصطناعي",
+      "title_en": "AI visuals",
+      "category": "motion",
+      "image": "",
+      "url": ""
+    }
+  ]
+}

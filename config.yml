@@ -1,0 +1,57 @@
+backend:
+  name: github
+  repo: mohmedmohsen-ghrapic/my-portfolio
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: content
+    label: محتوى الموقع
+    files:
+      - name: clients
+        label: العملاء
+        file: data/clients.json
+        format: json
+        fields:
+          - label: قائمة العملاء
+            name: items
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: اسم العميل, name: name, widget: string }
+              - { label: الشعار (اختياري), name: logo, widget: image, required: false }
+              - { label: رابط (اختياري), name: url, widget: string, required: false }
+      - name: works
+        label: الأعمال
+        file: data/works.json
+        format: json
+        fields:
+          - label: قائمة الأعمال
+            name: items
+            widget: list
+            summary: "{{fields.title_ar}}"
+            fields:
+              - { label: العنوان بالعربي, name: title_ar, widget: string }
+              - { label: العنوان بالإنجليزي, name: title_en, widget: string }
+              - label: التصنيف
+                name: category
+                widget: select
+                options:
+                  - { label: هوية, value: brand }
+                  - { label: موشن, value: motion }
+                  - { label: سوشيال, value: social }
+                  - { label: ويب, value: web }
+              - { label: صورة العمل, name: image, widget: image, required: false }
+              - { label: رابط العمل (اختياري), name: url, widget: string, required: false }
+      - name: site
+        label: الأرقام والتواصل
+        file: data/site.json
+        format: json
+        fields:
+          - { label: سنوات الخبرة, name: years, widget: string }
+          - { label: عدد المشاريع, name: projects, widget: string }
+          - { label: عدد العملاء, name: clients, widget: string }
+          - { label: رقم الواتساب (بصيغة دولية بدون +), name: whatsapp, widget: string, required: false }
+          - { label: الإيميل, name: email, widget: string }
